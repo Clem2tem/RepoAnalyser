@@ -1,0 +1,21 @@
+{
+  "name": "repo-cleaner",
+  "version": "0.0.1",
+  "private": false,
+  "type": "module",
+  "bin": {
+    "repo-cleaner": "./dist/index.js"
+  },
+  "dependencies": {
+    "@clementdt/repo-cleaner-core": "0.0.1",
+    "commander": "^12.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "eslint \"src/**/*.{ts,tsx}\"",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3"
+  }
+}
